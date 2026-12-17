@@ -1,0 +1,8 @@
+# Local database credentials
+flyway-local.properties
+
+# Maven build output
+target/
+
+# NetBeans
+nbproject/private/
